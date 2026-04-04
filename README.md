@@ -268,6 +268,7 @@ This project demonstrates real-world cloud-native deployment practices.
 
 ##  Author
 
-#### Ritu Patil
+#### Riyaj Kalawant
+
 
 ---
